@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Jiu-Jitsu Brésilien</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo" id="nav-logo"></div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#discipline">La Discipline</a></li>
+            <li><a href="#horaires">Horaires</a></li>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="hero-titre"></h1>
+            <p class="tagline" id="hero-slogan"></p>
+            <p class="subtitle" id="hero-description"></p>
+            <a href="#contact" class="btn-primary">Cours d'essai gratuit</a>
+        </div>
+    </section>
+
+    <!-- Discipline Section -->
+    <section id="discipline" class="discipline">
+        <div class="container">
+            <h2>Le Jiu-Jitsu Brésilien</h2>
+            <div class="discipline-grid" id="discipline-grid">
+                <!-- Généré dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Horaires Section -->
+    <section id="horaires" class="horaires">
+        <div class="container">
+            <h2>Horaires des Cours</h2>
+            <div class="schedule-table" id="schedule-table">
+                <div class="schedule-row header">
+                    <div class="schedule-cell">Jour</div>
+                    <div class="schedule-cell">Cours</div>
+                    <div class="schedule-cell">Horaire</div>
+                    <div class="schedule-cell">Niveau</div>
+                </div>
+                <!-- Généré dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs Section -->
+    <section id="tarifs" class="tarifs">
+        <div class="container">
+            <h2>Nos Tarifs</h2>
+            <div class="pricing-grid" id="pricing-grid">
+                <!-- Généré dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p id="contact-adresse"></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p id="contact-email"></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p id="contact-telephone"></p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" id="link-facebook">Facebook</a>
+                        <a href="#" class="social-link" id="link-instagram">Instagram</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Votre téléphone">
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="">Objet de votre demande</option>
+                            <option value="essai">Cours d'essai</option>
+                            <option value="inscription">Inscription</option>
+                            <option value="info">Demande d'information</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" id="footer-logo"></div>
+                <p>Club de Jiu-Jitsu Brésilien</p>
+                <p class="copyright" id="footer-copyright"></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
