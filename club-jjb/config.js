@@ -6,7 +6,7 @@ const CONFIG = {
 
     // ---- INFORMATIONS DU CLUB ----
     nomClub: "JJB CLUB",
-    slogan: "L'art de la souplesse",
+    slogan: "L'art de la souplessse",
     description: "Rejoignez notre club et découvrez le Jiu-Jitsu Brésilien",
 
     // ---- COORDONNÉES ----
