@@ -1,0 +1,27 @@
+# Configuration Hermes Agent — à copier dans ~/.hermes/config.yaml
+# Les secrets (clés d'API) vont dans ~/.hermes/.env, jamais ici.
+# Référence complète : cli-config.yaml.example dans le dépôt NousResearch/hermes-agent
+
+model:
+  # Modèle par défaut (format provider/modèle). Exemples :
+  #   anthropic/claude-sonnet-4.5     (via OpenRouter ou clé Anthropic)
+  #   openai/gpt-5                    (via OpenRouter ou clé OpenAI)
+  default: "anthropic/claude-sonnet-4.5"
+
+  # Fournisseur d'inférence :
+  #   "openrouter" - OpenRouter, une seule clé pour 300+ modèles (OPENROUTER_API_KEY)
+  #   "anthropic"  - API Anthropic directe (ANTHROPIC_API_KEY)
+  #   "nous"       - Nous Portal, connexion OAuth via `hermes model`
+  #   "auto"       - détection selon les clés présentes dans .env
+  provider: "openrouter"
+
+agent:
+  # Niveau de raisonnement : none, low, medium, high
+  reasoning_effort: "medium"
+
+terminal:
+  # "local" exécute les commandes sur ta machine. "docker" les isole dans un conteneur.
+  backend: "local"
+
+telemetry:
+  enabled: false
